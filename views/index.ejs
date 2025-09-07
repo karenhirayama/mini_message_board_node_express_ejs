@@ -1,0 +1,17 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="/styles.css">
+    </head>
+    <body>
+        <% messages.map((message) => { %>
+            <div>
+                <span class="message-user"> <%= message.user %> </span>
+                <span> <%= message.text %> </span>
+                <span> <%= message.added %> </span>
+            </div>
+        <% }) %>
+        <div>
+            <a href="/new">Add new message</a>
+        </div>
+    </body>
+</html>
